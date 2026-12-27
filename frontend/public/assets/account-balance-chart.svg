@@ -1,0 +1,54 @@
+<svg viewBox="0 0 900 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="900" height="400" fill="#ffffff"/>
+  
+  <!-- Grid lines -->
+  <line x1="50" y1="350" x2="850" y2="350" stroke="#f0f0f0" stroke-width="1"/>
+  <line x1="50" y1="280" x2="850" y2="280" stroke="#f0f0f0" stroke-width="1"/>
+  <line x1="50" y1="210" x2="850" y2="210" stroke="#f0f0f0" stroke-width="1"/>
+  <line x1="50" y1="140" x2="850" y2="140" stroke="#f0f0f0" stroke-width="1"/>
+  <line x1="50" y1="70" x2="850" y2="70" stroke="#f0f0f0" stroke-width="1"/>
+  
+  <!-- Y-axis labels -->
+  <text x="35" y="355" font-size="12" fill="#94a3b8" text-anchor="end">$0k</text>
+  <text x="35" y="285" font-size="12" fill="#94a3b8" text-anchor="end">$0.9k</text>
+  <text x="35" y="215" font-size="12" fill="#94a3b8" text-anchor="end">$1.8k</text>
+  <text x="35" y="145" font-size="12" fill="#94a3b8" text-anchor="end">$2.7k</text>
+  <text x="35" y="75" font-size="12" fill="#94a3b8" text-anchor="end">$3.6k</text>
+  
+  <!-- X-axis -->
+  <line x1="50" y1="350" x2="850" y2="350" stroke="#e5e7eb" stroke-width="2"/>
+  
+  <!-- Chart area gradient (teal color area) -->
+  <defs>
+    <linearGradient id="chartGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#14b8a6;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#14b8a6;stop-opacity:0" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Chart line and area -->
+  <path d="M 80 280 Q 150 200, 220 240 T 360 150 T 500 280 T 640 200 T 780 260" 
+        fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <path d="M 80 280 Q 150 200, 220 240 T 360 150 T 500 280 T 640 200 T 780 260 L 780 350 Q 640 350, 500 350 Q 360 350, 220 350 Q 150 350, 80 350 Z" 
+        fill="url(#chartGradient)"/>
+  
+  <!-- Data points -->
+  <circle cx="80" cy="280" r="5" fill="#0f766e" stroke="white" stroke-width="2"/>
+  <circle cx="150" cy="200" r="5" fill="#0f766e" stroke="white" stroke-width="2"/>
+  <circle cx="220" cy="240" r="5" fill="#0f766e" stroke="white" stroke-width="2"/>
+  <circle cx="360" cy="150" r="5" fill="#0f766e" stroke="white" stroke-width="2"/>
+  <circle cx="500" cy="280" r="5" fill="#0f766e" stroke="white" stroke-width="2"/>
+  <circle cx="640" cy="200" r="5" fill="#0f766e" stroke="white" stroke-width="2"/>
+  <circle cx="780" cy="260" r="5" fill="#0f766e" stroke="white" stroke-width="2"/>
+  
+  <!-- X-axis labels -->
+  <text x="80" y="375" font-size="12" fill="#94a3b8" text-anchor="middle">Jan</text>
+  <text x="150" y="375" font-size="12" fill="#94a3b8" text-anchor="middle">Feb</text>
+  <text x="220" y="375" font-size="12" fill="#94a3b8" text-anchor="middle">Mar</text>
+  <text x="360" y="375" font-size="12" fill="#94a3b8" text-anchor="middle">Apr</text>
+  <text x="500" y="375" font-size="12" fill="#94a3b8" text-anchor="middle">May</text>
+  <text x="640" y="375" font-size="12" fill="#94a3b8" text-anchor="middle">Jun</text>
+  <text x="780" y="375" font-size="12" fill="#94a3b8" text-anchor="middle">Jul</text>
+</svg>

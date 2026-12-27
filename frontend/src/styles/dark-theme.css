@@ -1,0 +1,465 @@
+/* Professional dark theme inspired by modern apps (WhatsApp/Instagram/Facebook) */
+:root.dark-theme {
+  --bg: #0b1020;
+  --surface: #0f1724;
+  --card: #111827;
+  --muted: #9aa4b2;
+  --text: #e6eef6;
+  --accent: #2b8cff;
+  --success: #22c55e;
+  --danger: #ef4444;
+  --border: rgba(255,255,255,0.06);
+}
+
+/* Base overrides when dark theme is active */
+.dark-theme body,
+.dark-theme .app-container,
+.dark-theme .main-content {
+  background: var(--bg) !important;
+  color: var(--text) !important;
+}
+
+.dark-theme {
+  background-color: var(--bg) !important;
+  color: var(--text) !important;
+}
+
+/* Cards and surfaces */
+.dark-theme .card,
+.dark-theme .auth-card,
+.dark-theme .sidebar,
+.dark-theme .app-header {
+  background: var(--surface) !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
+
+/* Forms and inputs */
+.dark-theme input,
+.dark-theme textarea,
+.dark-theme select {
+  background: rgba(255,255,255,0.03) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+
+.dark-theme input::placeholder,
+.dark-theme textarea::placeholder {
+  color: rgba(230, 238, 246, 0.5) !important;
+}
+
+.dark-theme input:focus,
+.dark-theme textarea:focus {
+  background: rgba(255,255,255,0.06) !important;
+  border-color: var(--accent) !important;
+}
+
+/* Links and text */
+.dark-theme a,
+.dark-theme .link {
+  color: var(--accent) !important;
+}
+
+.dark-theme a:hover,
+.dark-theme .link:hover {
+  opacity: 0.8;
+}
+
+/* Messages and notifications */
+.dark-theme .save-notification,
+.dark-theme .error-message,
+.dark-theme .success-message {
+  background: rgba(255,255,255,0.04) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+
+/* Sidebar styling */
+.dark-theme .sidebar {
+  background: #0a0f1a !important;
+  border-right-color: var(--border) !important;
+}
+
+.dark-theme .sidebar a {
+  color: var(--muted) !important;
+}
+
+.dark-theme .sidebar a.active {
+  color: var(--text) !important;
+  background: rgba(43, 140, 255, 0.1) !important;
+}
+
+/* Progress and visual elements */
+.dark-theme .goal-card .progress-fill {
+  background: linear-gradient(90deg, var(--accent), #6dd3ff) !important;
+}
+
+.dark-theme .balance-card {
+  background: linear-gradient(135deg, #1a4d8f, #2b8cff) !important;
+}
+
+/* Shadows and depth */
+.dark-theme .card,
+.dark-theme .auth-card,
+.dark-theme .modal-content {
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6) !important;
+}
+
+/* Buttons */
+.dark-theme .primary-btn {
+  background: linear-gradient(180deg, var(--accent), #1d6fe8) !important;
+  color: white !important;
+  border: none !important;
+}
+
+.dark-theme .primary-btn:hover {
+  opacity: 0.9 !important;
+}
+
+.dark-theme .primary-btn.btn-outline {
+  background: transparent !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text) !important;
+}
+
+/* Toggles and switches */
+.dark-theme .toggle-switch {
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+.dark-theme .toggle-switch input:checked + .toggle-slider {
+  background: var(--accent) !important;
+}
+
+.dark-theme .toggle-slider {
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Tables and data displays */
+.dark-theme table {
+  background: transparent !important;
+}
+
+.dark-theme tr {
+  border-bottom-color: var(--border) !important;
+}
+
+.dark-theme th {
+  background: rgba(255, 255, 255, 0.02) !important;
+  color: var(--text) !important;
+}
+
+.dark-theme td {
+  color: var(--text) !important;
+}
+
+/* Badges and tags */
+.dark-theme .badge {
+  background: rgba(43, 140, 255, 0.2) !important;
+  color: var(--accent) !important;
+}
+
+/* Headers */
+.dark-theme h1,
+.dark-theme h2,
+.dark-theme h3,
+.dark-theme h4,
+.dark-theme h5,
+.dark-theme h6 {
+  color: var(--text) !important;
+}
+
+.dark-theme .page-subtitle {
+  color: var(--muted) !important;
+}
+
+/* Dividers */
+.dark-theme .divider {
+  color: var(--muted) !important;
+}
+
+.dark-theme .divider::before,
+.dark-theme .divider::after {
+  background-color: var(--border) !important;
+}
+
+/* Charts and visualization */
+.dark-theme .recharts-tooltip {
+  background: rgba(0, 0, 0, 0.6) !important;
+}
+
+.dark-theme .notification-badge {
+  background: var(--danger) !important;
+}
+
+/* Form labels */
+.dark-theme label {
+  color: var(--text) !important;
+}
+
+/* Auth specific */
+.dark-theme .auth-container {
+  background: var(--bg) !important;
+}
+
+.dark-theme .google-button-custom {
+  background: var(--surface) !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
+
+.dark-theme .google-button-custom:hover {
+  background: rgba(255, 255, 255, 0.06) !important;
+}
+
+/* Scrollbar styling */
+.dark-theme ::-webkit-scrollbar {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.dark-theme ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.dark-theme ::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Keep the surfaces used across pages consistent with the dark palette. */
+.dark-theme {
+  color-scheme: dark;
+  --dark-background: #0b1220;
+  --dark-surface: #131e2e;
+  --dark-surface-raised: #1a283a;
+  --dark-border: #2a394d;
+  --dark-text: #e6edf7;
+  --dark-muted: #a4b1c2;
+}
+
+.dark-theme body,
+.dark-theme #root,
+.dark-theme .main-content,
+.dark-theme .dashboard-container,
+.dark-theme .page,
+.dark-theme .page-container {
+  background-color: var(--dark-background) !important;
+  color: var(--dark-text) !important;
+}
+
+.dark-theme .card,
+.dark-theme .summary-card,
+.dark-theme .stat-card,
+.dark-theme .chart-card,
+.dark-theme .transaction,
+.dark-theme .welcome-section,
+.dark-theme .budget-header,
+.dark-theme .budget-section,
+.dark-theme .transactions-header,
+.dark-theme .search-filter-bar,
+.dark-theme .transactions-table,
+.dark-theme .form-card,
+.dark-theme .goal-card,
+.dark-theme .app-header,
+.dark-theme .auth-card,
+.dark-theme .profile-card-professional,
+.dark-theme .user-menu,
+.dark-theme .notification-dropdown,
+.dark-theme .modal-content,
+.dark-theme .scroll-btn {
+  background-color: var(--dark-surface) !important;
+  border-color: var(--dark-border) !important;
+  color: var(--dark-text) !important;
+}
+
+.dark-theme .transaction-item,
+.dark-theme .budget-icon,
+.dark-theme .icon-btn,
+.dark-theme .input-wrapper,
+.dark-theme .form-grid input,
+.dark-theme .form-grid select,
+.dark-theme .filter-btn,
+.dark-theme .tab-btn,
+.dark-theme .quick-add-buttons button,
+.dark-theme .trend-range-buttons button,
+.dark-theme .user-menu-item:hover,
+.dark-theme .notification-item:hover,
+.dark-theme .notification-item.unread,
+.dark-theme .range-buttons button:hover:not(.active),
+.dark-theme .scroll-btn:hover {
+  background-color: var(--dark-surface-raised) !important;
+  border-color: var(--dark-border) !important;
+  color: var(--dark-text) !important;
+}
+
+.dark-theme .welcome-text h1,
+.dark-theme .welcome-text p,
+.dark-theme .budget-header h1,
+.dark-theme .transactions-header h1,
+.dark-theme .budget-section h2,
+.dark-theme .budget-section h3,
+.dark-theme .transactions-table th,
+.dark-theme .transactions-table td,
+.dark-theme .form-card h2,
+.dark-theme .form-card h3,
+.dark-theme .goal-card h2,
+.dark-theme .goal-card h3,
+.dark-theme .goal-card h4,
+.dark-theme .card-value,
+.dark-theme .transaction-details h4,
+.dark-theme .notification-header h4,
+.dark-theme .notification-item h5,
+.dark-theme .user-menu-header h4,
+.dark-theme .user-menu-item,
+.dark-theme .card-title,
+.dark-theme .profile-name,
+.dark-theme .icon-btn {
+  color: var(--dark-text) !important;
+}
+
+.dark-theme .welcome-text p,
+.dark-theme .card-label,
+.dark-theme .page-header p,
+.dark-theme .page-subtitle,
+.dark-theme .chart-subtitle,
+.dark-theme .transaction-details p,
+.dark-theme .budget-header p,
+.dark-theme .budget-section p,
+.dark-theme .transactions-header p,
+.dark-theme .form-card label,
+.dark-theme .goal-card p,
+.dark-theme .goal-card span,
+.dark-theme .notification-item p,
+.dark-theme .notification-time,
+.dark-theme .user-menu-header p,
+.dark-theme .toggle-description,
+.dark-theme .form-grid label,
+.dark-theme .toggle-label,
+.dark-theme .no-notifications {
+  color: var(--dark-muted) !important;
+}
+
+.dark-theme .transaction-item:hover,
+.dark-theme .notification-item.unread {
+  background-color: #1b2c40 !important;
+}
+
+.dark-theme .card,
+.dark-theme .summary-card,
+.dark-theme .stat-card,
+.dark-theme .chart-card,
+.dark-theme .transaction,
+.dark-theme .welcome-section,
+.dark-theme .profile-card-professional,
+.dark-theme .budget-header,
+.dark-theme .budget-section,
+.dark-theme .transactions-header,
+.dark-theme .search-filter-bar,
+.dark-theme .transactions-table,
+.dark-theme .form-card,
+.dark-theme .goal-card,
+.dark-theme .modal-content,
+.dark-theme .user-menu-header,
+.dark-theme .notification-header,
+.dark-theme .toggle-row,
+.dark-theme .form-grid input,
+.dark-theme .form-grid select,
+.dark-theme input,
+.dark-theme select,
+.dark-theme textarea,
+.dark-theme table th,
+.dark-theme table td {
+  border-color: var(--dark-border) !important;
+}
+
+.dark-theme input,
+.dark-theme select,
+.dark-theme textarea {
+  background-color: var(--dark-surface-raised) !important;
+  color: var(--dark-text) !important;
+}
+
+.dark-theme input::placeholder,
+.dark-theme textarea::placeholder {
+  color: #8292a8 !important;
+}
+
+.dark-theme .sidebar {
+  background-color: #0a111d !important;
+  border-right: 1px solid var(--dark-border);
+}
+
+.dark-theme .sidebar a.active {
+  background-color: #1b2c40 !important;
+  color: var(--dark-text) !important;
+}
+
+.dark-theme .notification-btn:hover,
+.dark-theme .user-menu-item:hover,
+.dark-theme .notification-item:hover,
+.dark-theme .scroll-btn:hover {
+  background-color: #26374c !important;
+}
+
+.dark-theme .notification-header,
+.dark-theme .user-menu-header,
+.dark-theme .user-menu-divider {
+  border-bottom-color: var(--dark-border) !important;
+}
+
+.dark-theme .user-menu-divider {
+  background-color: var(--dark-border) !important;
+}
+
+.dark-theme .divider::before,
+.dark-theme .divider::after,
+.dark-theme .auth-footer {
+  border-color: var(--dark-border) !important;
+  background-color: var(--dark-border) !important;
+}
+
+.dark-theme .auth-footer {
+  background: transparent !important;
+}
+
+.dark-theme .logout-card {
+  background-color: rgba(127, 29, 29, 0.24) !important;
+  border-color: rgba(248, 113, 113, 0.35) !important;
+}
+
+.dark-theme .profile-avatar-large {
+  background-color: #26374c !important;
+  color: #dbeafe !important;
+}
+
+.dark-theme .transactions-list::-webkit-scrollbar-track {
+  background: var(--dark-background);
+}
+
+.dark-theme .transactions-list::-webkit-scrollbar-thumb {
+  background: #42536a;
+}
+
+.dark-theme .notification-btn,
+.dark-theme .notification-btn:hover {
+  color: #fff !important;
+  background: linear-gradient(135deg, #0f766e, #0e9f91) !important;
+  border-color: #5eead4 !important;
+}
+
+.dark-theme .recharts-default-tooltip {
+  background-color: var(--dark-surface) !important;
+  border: 1px solid var(--dark-border) !important;
+  color: var(--dark-text) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5) !important;
+}
+
+.dark-theme .recharts-tooltip-label,
+.dark-theme .recharts-tooltip-item,
+.dark-theme .recharts-tooltip-item-name,
+.dark-theme .recharts-tooltip-item-value,
+.dark-theme .recharts-tooltip-item-separator,
+.dark-theme .recharts-default-tooltip p,
+.dark-theme .recharts-default-tooltip span {
+  color: var(--dark-text) !important;
+}

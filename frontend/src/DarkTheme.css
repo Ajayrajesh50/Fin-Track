@@ -1,0 +1,130 @@
+/* Dark Theme Variables managed via root class */
+:root.dark-theme {
+    --bg-color: #0f172a;
+    --card-bg: #1e293b;
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --border-color: #334155;
+    --input-bg: #334155;
+    --hover-bg: #334155;
+}
+
+/* Base Dark Theme Overrides */
+.dark-theme body {
+    background-color: var(--bg-color) !important;
+    color: var(--text-primary) !important;
+}
+
+.dark-theme .app-container {
+    background-color: var(--bg-color) !important;
+}
+
+.dark-theme .card,
+.dark-theme .summary-card,
+.dark-theme .stat-card,
+.dark-theme .chart-card {
+    background-color: var(--card-bg) !important;
+    border-color: var(--border-color) !important;
+    color: var(--text-primary) !important;
+}
+
+.dark-theme h1,
+.dark-theme h2,
+.dark-theme h3,
+.dark-theme h4,
+.dark-theme h5 {
+    color: var(--text-primary) !important;
+}
+
+.dark-theme p,
+.dark-theme span,
+.dark-theme label,
+.dark-theme .card-label,
+.dark-theme .page-subtitle {
+    color: var(--text-secondary) !important;
+}
+
+.dark-theme input,
+.dark-theme select,
+.dark-theme .form-input {
+    background-color: var(--input-bg) !important;
+    border-color: var(--border-color) !important;
+    color: var(--text-primary) !important;
+}
+
+.dark-theme .table-container table th {
+    color: var(--text-secondary) !important;
+    border-bottom-color: var(--border-color) !important;
+}
+
+.dark-theme .table-container table td {
+    border-bottom-color: var(--border-color) !important;
+    color: var(--text-primary) !important;
+}
+
+/* Header & Sidebar Dark Mode */
+.dark-theme .app-header {
+    background-color: var(--card-bg) !important;
+    border-bottom-color: var(--border-color) !important;
+}
+
+.dark-theme .user-menu,
+.dark-theme .notification-dropdown {
+    background-color: var(--card-bg) !important;
+    border-color: var(--border-color) !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5) !important;
+}
+
+.dark-theme .user-menu-item:hover,
+.dark-theme .notification-item.unread {
+    background-color: var(--hover-bg) !important;
+}
+
+/* Settings Page Specific Dark Mode */
+.dark-theme .profile-card-professional {
+    background-color: var(--card-bg) !important;
+    /* Was light grey */
+}
+
+.dark-theme .profile-avatar-large {
+    background-color: #334155 !important;
+    color: #e2e8f0 !important;
+}
+
+.dark-theme .btn-outline {
+    border-color: var(--border-color) !important;
+    color: var(--text-secondary) !important;
+}
+
+.dark-theme .btn-outline:hover {
+    background-color: var(--hover-bg) !important;
+    color: var(--text-primary) !important;
+}
+
+.dark-theme .toggle-row {
+    border-bottom-color: var(--border-color) !important;
+}
+
+.dark-theme .logout-card {
+    background-color: rgba(239, 68, 68, 0.1) !important;
+    border-color: rgba(239, 68, 68, 0.2) !important;
+}
+
+/* Charts Dark Mode Text */
+.dark-theme .recharts-cartesian-axis-tick-value {
+    fill: var(--text-secondary) !important;
+}
+
+.dark-theme .recharts-legend-item-text {
+    color: var(--text-secondary) !important;
+}
+
+.dark-theme .recharts-tooltip-cursor {
+    fill: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Tooltip Custom Style for Dark Mode (inlined in JS usually, but here for global overrides if possible) */
+.dark-theme .recharts-default-tooltip {
+    background-color: var(--card-bg) !important;
+    border-color: var(--border-color) !important;
+}
